@@ -1,0 +1,55 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyi
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environment
+.venv/
+env/
+ENV/
+
+# ==========================
+# Docker
+# ==========================
+*.env
+docker-compose.override.yml
+*.pid
+*.sock
+*.sqlite3
+
+# ==========================
+# Playwright / Browsers
+# ==========================
+playwright/.local-browsers/
+playwright/.cache/
+
+# ==========================
+# IDE / Editor
+# ==========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.DS_Store
+
+# ==========================
+# GitHub Actions / CI
+# ==========================
+*.retry
+*.tmp
+
+# ==========================
+# Misc
+# ==========================
+assets/demo.gif
